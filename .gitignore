@@ -1,0 +1,64 @@
+# Environment
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+dist/
+build/
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Node / Vite
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Docker / runtime data
+*.pid
+*.log
+docker-data/
+mongo-data/
+redis-data/
+qdrant-data/
+model-cache/
+
+# Uploads and generated local files
+uploads/
+tmp/
+temp/
+*.sqlite
+*.db
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Test and coverage reports
+coverage/
+frontend/coverage/
+frontend/.nyc_output/
+
+# TypeScript
+*.tsbuildinfo
